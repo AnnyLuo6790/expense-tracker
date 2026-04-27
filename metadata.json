@@ -1,0 +1,12 @@
+{
+  "name": "ZenSpend - iOS Style Expense Tracker",
+  "description": "A minimalist, AI-powered expense tracker with CSV import, OCR screenshot recognition, and smart financial optimization suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI OCR",
+    "Data Import/Export",
+    "Financial Analytics"
+  ]
+}
